@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="MLSampleApp.Console/MLSampleApp.Console.csproj" />
+  <Project Path="PredictiveModel_WebApi/PredictiveModel_WebApi.csproj" />
 </Solution>
